@@ -1,0 +1,29 @@
+{
+  "clients": [
+    {
+      "id": 1,
+      "name": "Client A - Entreprise Alpha",
+      "adsId": "123-456-7890"
+    },
+    {
+      "id": 2,
+      "name": "Client B - Entreprise Beta",
+      "adsId": "234-567-8901"
+    },
+    {
+      "id": 3,
+      "name": "Client C - Entreprise Gamma",
+      "adsId": "345-678-9012"
+    },
+    {
+      "id": 4,
+      "name": "Client D - Entreprise Delta",
+      "adsId": "456-789-0123"
+    },
+    {
+      "id": 5,
+      "name": "Client E - Entreprise Epsilon",
+      "adsId": "567-890-1234"
+    }
+  ]
+}
